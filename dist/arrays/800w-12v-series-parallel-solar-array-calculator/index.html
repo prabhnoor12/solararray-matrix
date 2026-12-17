@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>800W 12V Solar Array (2S2P S-P): Cold Voc &amp; MPPT Chart</title>
+  <meta name="description" content="Wiring a 800W 12V Series-Parallel String (Balanced Voc) (2S2P) solar array? 0°F cold-snap Voc spikes to 55.5V (100V/71A MPPT needed). Check winter kWh &amp; PV wire size →">
+  <meta name="application-name" content="SolarArrayMatrix">
+  <meta property="og:site_name" content="SolarArrayMatrix">
+  <meta property="og:title" content="800W 12V Solar Array (2S2P S-P): Cold Voc &amp; MPPT Chart">
+  <meta property="og:description" content="Wiring a 800W 12V Series-Parallel String (Balanced Voc) (2S2P) solar array? 0°F cold-snap Voc spikes to 55.5V (100V/71A MPPT needed). Check winter kWh &amp; PV wire size →">
+  <meta property="og:url" content="https://solararraymatrix.com/arrays/800w-12v-series-parallel-solar-array-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="article:modified_time" content="2026-12-17">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="canonical" href="https://solararraymatrix.com/arrays/800w-12v-series-parallel-solar-array-calculator/">
+  <link rel="stylesheet" href="/assets/styles.9b797cf9.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"800W Solar Array on 12V (2S2P Series-Parallel): MPPT, Cold Voc & Wire Size","url":"https://solararraymatrix.com/arrays/800w-12v-series-parallel-solar-array-calculator/","applicationCategory":"UtilitiesApplication"},{"@type":"Dataset","name":"800W Solar Array on 12V (2S2P Series-Parallel): MPPT, Cold Voc & Wire Size","description":"NEC 690.7 cold-weather Voc, MPPT amperage, and seasonal kWh harvest dataset for 800W 12V Solar Array (2S2P S-P)","url":"https://solararraymatrix.com/arrays/800w-12v-series-parallel-solar-array-calculator/","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"SolarArrayMatrix","url":"https://solararraymatrix.com/"},"dateModified":"2026-12-17"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What MPPT charge controller size do I need for a 800W solar array on 12V (2S2P)?","acceptedAnswer":{"@type":"Answer","text":"A 800W solar array wired in 2S2P (4 × 200W panels) on a 12V battery bank requires a minimum 71-amp MPPT controller rated for at least 100V DC input to survive a 0°F cold-weather Voc spike of 55.5V (vs 48.6V at 77°F)."}},{"@type":"Question","name":"How many kWh per day does a 800W solar array produce in winter vs summer?","acceptedAnswer":{"@type":"Answer","text":"Factoring in 80% real-world MPPT and wiring efficiency, a 800W array harvests roughly 1.6 kWh/day during winter (2.5 Peak Sun Hours) and 3.33 kWh/day in summer (5.2 Peak Sun Hours)."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://solararraymatrix.com/"},{"@type":"ListItem","position":2,"name":"800W 12V Solar Array (2S2P S-P)","item":"https://solararraymatrix.com/arrays/800w-12v-series-parallel-solar-array-calculator/"}]}]}</script>
+  <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-badge">PV</span>
+        <span>SolarArrayMatrix</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#arrays">Solar Arrays</a>
+        <a href="/#mppt">Cold Voc / MPPT</a>
+        <a href="/#batteries">LiFePO4 Banks</a>
+        <a href="/#kits">Off-Grid Kits</a>
+      </nav>
+      <search class="search-bar">
+        <input id="quick-jump" type="search" list="solar-pages-list" placeholder="Jump to 4000W 48V, Victron 150V, Cabin..." aria-label="Search solar array calculators">
+        <datalist id="solar-pages-list"></datalist>
+      </search>
+      <button id="btn-open-binder" class="binder-btn" type="button">📌 Binder (<span id="binder-count">0</span>)</button>
+      <button id="theme-toggle" class="theme-btn" type="button">🌙 Dark</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="ad-slot ad-leaderboard" data-ad-slot="top-leaderboard" aria-hidden="true"></div>
+    <div class="layout-grid">
+      <main>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#arrays">Solar Arrays</a><span>/</span><span>800W 12V Solar Array (2S2P S-P)</span></nav>
+        
+    <section id="hero-panel" class="hero-card">
+      <h1>800W Solar Array on 12V (2S2P Series-Parallel): MPPT, Cold Voc &amp; Wire Size</h1>
+        <div class="eeat-stamp"><span>✓ <strong>NEC 690.7 Cold-Voc &amp; 690.8 PV Sizing Verified</strong></span><span>•</span><time datetime="2026-12-17">Updated Dec 2026</time><span>•</span><a href="/about/">Engineering Methodology →</a></div>
+      <p class="hero-sub">Topology: <strong>2S2P (Series-Parallel String (Balanced Voc))</strong> • Panels: <strong>4 × 200W</strong> • NEC 690.8 Min Wire: <strong>8 AWG PV</strong>.</p>
+      <div class="snippet-box">
+        <h2>What MPPT &amp; Cold-Weather Voc Limit Does a 800W 12V (2S2P) Array Need?</h2>
+        <p class="snippet-answer">A <strong>800W 12V solar array in 2S2P</strong> sits at <strong>48.6V STC</strong> but spikes to <strong>55.5V at 0°F</strong> (57.2V at -20°F), requiring a <strong>100V / 71A MPPT</strong>, 8 AWG PV wire (33A NEC ampacity), and producing <strong>1.6–3.33 kWh/day</strong>.</p>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-box highlight"><div class="kpi-label">0°F Cold-Snap Voc</div><div class="kpi-val">55.5 V</div><div class="kpi-sub">77°F STC: 48.6V</div></div>
+        <div class="kpi-box highlight"><div class="kpi-label">Min MPPT Rating</div><div class="kpi-val">100V / 71A</div><div class="kpi-sub">12V Battery Bank</div></div>
+        <div class="kpi-box"><div class="kpi-label">Winter / Summer Yield</div><div class="kpi-val">1.6–3.33 kWh</div><div class="kpi-sub">2.5 vs 5.2 Peak Sun Hrs</div></div>
+        <div class="kpi-box"><div class="kpi-label">NEC 690.8 Wire &amp; Fuse</div><div class="kpi-val">8 AWG PV</div><div class="kpi-sub">33A min ampacity</div></div>
+      </div>
+    </section>
+
+    <section class="card isolated-widget" id="solar-calculator">
+    <h2 style="margin-top:0">Live Solar Array, Cold-Weather Voc &amp; MPPT Voltage Calculator</h2>
+    <div class="calc-grid">
+      <div class="field"><label for="inp-series">Panels in Series (S)</label><input id="inp-series" type="number" min="1" max="16" value="2"></div>
+      <div class="field"><label for="inp-parallel">Parallel Strings (P)</label><input id="inp-parallel" type="number" min="1" max="8" value="2"></div>
+      <div class="field"><label for="inp-panel-w">Watts per Panel (W)</label><input id="inp-panel-w" type="number" min="50" max="700" step="10" value="200"></div>
+      <div class="field"><label for="inp-panel-voc">Panel STC Voc (Volts)</label><input id="inp-panel-voc" type="number" min="15" max="60" step="0.1" value="24.3"></div>
+      <div class="field"><label for="inp-min-temp">Record Cold Temp (°F)</label><input id="inp-min-temp" type="number" min="-40" max="50" step="5" value="0"></div>
+      <div class="field"><label for="inp-mppt-v">MPPT Max Input (V)</label><input id="inp-mppt-v" type="number" min="30" max="600" step="5" value="100"></div>
+      <div class="field"><label for="inp-sys-v">Battery Bank Voltage</label>
+        <select id="inp-sys-v">
+          <option value="12" selected>12V LiFePO4</option>
+          <option value="24" >24V LiFePO4</option>
+          <option value="48" >48V Server-Rack LiFePO4</option>
+        </select>
+      </div>
+      <div class="field"><label for="inp-psh">Peak Sun Hours / Day</label><input id="inp-psh" type="number" min="1.5" max="7" step="0.5" value="4"></div>
+    </div>
+    <div id="out-verdict" class="alert-banner ok"></div>
+    <div class="kpi-grid">
+      <div class="kpi-box"><div class="kpi-label">Total Array Power</div><div class="kpi-val" id="out-watts">800 W</div></div>
+      <div class="kpi-box"><div class="kpi-label">77°F STC Voc</div><div class="kpi-val" id="out-voc-stc">48.6 V</div></div>
+      <div class="kpi-box highlight"><div class="kpi-label">Cold-Snap Voc</div><div class="kpi-val" id="out-voc-cold">55.5 V</div></div>
+      <div class="kpi-box"><div class="kpi-label">Daily Harvest / MPPT</div><div class="kpi-val" id="out-daily-kwh">--</div><div class="kpi-sub" id="out-mppt-amps">--</div></div>
+    </div>
+    <div class="svg-blueprint-wrap">
+    <svg viewBox="0 0 640 165" role="img" aria-label="Solar PV string wiring and cold-weather Voc MPPT safety gauge">
+      <rect x="14" y="16" width="155" height="128" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+      <text x="91" y="38" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10" font-weight="700">SOLAR PV ARRAY</text>
+      <rect x="30" y="50" width="54" height="36" fill="#065f46" stroke="#34d399" stroke-width="1.5"/>
+      <rect x="96" y="50" width="54" height="36" fill="#065f46" stroke="#34d399" stroke-width="1.5"/>
+      <rect x="30" y="94" width="54" height="36" fill="#065f46" stroke="#34d399" stroke-width="1.5"/>
+      <rect x="96" y="94" width="54" height="36" fill="#065f46" stroke="#34d399" stroke-width="1.5"/>
+      <line x1="169" y1="80" x2="215" y2="80" stroke="#f59e0b" stroke-width="4" stroke-dasharray="6 3"/>
+      <rect x="215" y="16" width="410" height="128" rx="8" fill="#090e0c" stroke="#475569" stroke-width="1.5"/>
+      <text id="svg-string-label" x="232" y="40" fill="#ecfdf5" font-family="monospace" font-size="12" font-weight="700">2S2P Array (800W) • Cold-Weather Voc Check</text>
+      <text x="232" y="64" fill="#94a3b8" font-family="monospace" font-size="10">NEC 690.7 COLD-MORNING OPEN-CIRCUIT VOLTAGE VS MPPT CEILING</text>
+      <rect x="232" y="76" width="280" height="22" rx="4" fill="#1e293b" stroke="#475569"/>
+      <rect id="svg-voc-bar" x="232" y="76" width="155" height="22" rx="4" fill="#22c55e"/>
+      <text id="svg-cold-voc" x="232" y="124" fill="#fbbf24" font-family="monospace" font-size="13" font-weight="700">55.5V / 100V (56%)</text>
+      <text x="610" y="124" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="10">NEC 690.7 (-0.33%/°C)</text>
+    </svg>
+  </div>
+    <div class="action-bar">
+      <button type="button" id="btn-save-solar" class="binder-btn">📌 Save Solar Spec</button>
+      <button type="button" id="btn-copy-link" class="action-pill">🔗 Copy Shareable Link</button>
+      <button type="button" id="btn-print-sheet" class="action-pill">⎙ Print Wiring Sheet</button>
+    </div>
+    <div class="bom-checklist" id="solar-bom-checklist">
+      <h3 style="margin:0 0 6px;font-size:0.94rem">🛒 Off-Grid Solar Materials Checklist (Auto-Saved)</h3>
+      <div class="bom-row" data-bom-id="panels"><input type="checkbox" id="bom-panels"><label for="bom-panels"><strong>4 × 200W Monocrystalline / Bifacial Solar Panels (2S2P)</strong></label><input class="bom-price-input" type="number" value="384"></div>
+      <div class="bom-row" data-bom-id="mppt"><input type="checkbox" id="bom-mppt"><label for="bom-mppt">100V MPPT Charge Controller + Dual-Pole DC PV Disconnect</label><input class="bom-price-input" type="number" value="220"></div>
+      <div class="bom-row" data-bom-id="wire"><input type="checkbox" id="bom-wire"><label for="bom-wire">10 AWG UV-Rated Solar PV Wire, MC4 Connectors &amp; Inline Fuses</label><input class="bom-price-input" type="number" value="145"></div>
+      <div class="bom-row" data-bom-id="racking"><input type="checkbox" id="bom-racking"><label for="bom-racking">Aluminum Roof / Ground-Mount Racking + Equipment Ground Lug</label><input class="bom-price-input" type="number" value="180"></div>
+      <div class="bom-total-bar"><span id="bom-progress-txt">0 / 4 Items Checked</span><span>Est. Hardware: <strong id="bom-grand-total">$870</strong></span></div>
+    </div>
+  </section>
+
+    <div class="ad-slot ad-incontent" data-ad-slot="incontent-1" aria-hidden="true"></div>
+
+    <section class="card deferred-section">
+      <h2 style="margin-top:0">Related 12V Off-Grid Solar Array Sizes</h2>
+      <div class="link-grid">
+        <a class="link-chip" href="/arrays/400w-12v-series-solar-array-calculator/">400W 12V Solar Array (2S1P Series)<small>0°F Voc: 55.5V • 36A MPPT</small></a><a class="link-chip" href="/arrays/400w-12v-series-parallel-solar-array-calculator/">400W 12V Solar Array (2S1P S-P)<small>0°F Voc: 55.5V • 36A MPPT</small></a><a class="link-chip" href="/arrays/600w-12v-series-solar-array-calculator/">600W 12V Solar Array (3S1P Series)<small>0°F Voc: 83.2V • 53A MPPT</small></a><a class="link-chip" href="/arrays/600w-12v-series-parallel-solar-array-calculator/">600W 12V Solar Array (3S1P S-P)<small>0°F Voc: 83.2V • 53A MPPT</small></a><a class="link-chip" href="/arrays/800w-12v-series-solar-array-calculator/">800W 12V Solar Array (2S2P Series)<small>0°F Voc: 55.5V • 71A MPPT</small></a><a class="link-chip" href="/arrays/1000w-12v-series-solar-array-calculator/">1,000W 12V Solar Array (1S5P Series)<small>0°F Voc: 27.7V • 88A MPPT</small></a><a class="link-chip" href="/arrays/1000w-12v-series-parallel-solar-array-calculator/">1,000W 12V Solar Array (3S2P S-P)<small>0°F Voc: 83.2V • 88A MPPT</small></a><a class="link-chip" href="/arrays/1200w-12v-series-solar-array-calculator/">1,200W 12V Solar Array (3S2P Series)<small>0°F Voc: 83.2V • 105A MPPT</small></a>
+      </div>
+    </section>
+
+    <section class="card deferred-section">
+      <h2 style="margin-top:0">Frequently Asked Questions</h2>
+      <div class="faq-item"><h3>What MPPT charge controller size do I need for a 800W solar array on 12V (2S2P)?</h3><p>A 800W solar array wired in 2S2P (4 × 200W panels) on a 12V battery bank requires a minimum 71-amp MPPT controller rated for at least 100V DC input to survive a 0°F cold-weather Voc spike of 55.5V (vs 48.6V at 77°F).</p></div><div class="faq-item"><h3>How many kWh per day does a 800W solar array produce in winter vs summer?</h3><p>Factoring in 80% real-world MPPT and wiring efficiency, a 800W array harvests roughly 1.6 kWh/day during winter (2.5 Peak Sun Hours) and 3.33 kWh/day in summer (5.2 Peak Sun Hours).</p></div>
+    </section>
+        <section class="sister-widget deferred-section" aria-label="Sister Engineering Calculators">
+          <h3 style="margin:0;font-size:0.96rem">🔗 Complete Your Off-Grid Solar &amp; Backup Power Build</h3>
+          <div class="sister-grid">
+            <a class="sister-card" href="https://wattsurgematrix.com" rel="noopener"><strong>🔋 WattSurgeMatrix.com</strong>Check appliance starting surge watts &amp; battery runtime hours →</a>
+            <a class="sister-card" href="https://wiresizematrix.com" rel="noopener"><strong>⚡ WireSizeMatrix.com</strong>Size NEC 310.16 PV wire gauge, DC voltage drop &amp; conduit fill →</a>
+            <a class="sister-card" href="https://roofpitchmatrix.com" rel="noopener"><strong>🏠 RoofPitchMatrix.com</strong>Calculate true roof pitch slope area &amp; solar mounting footprint →</a>
+            <a class="sister-card" href="https://minisplitbtumatrix.com" rel="noopener"><strong>❄️ MiniSplitBTUMatrix.com</strong>Size an off-grid solar inverter mini-split BTU &amp; daily watt burn →</a>
+          </div>
+        </section>
+      </main>
+      <aside class="sidebar-col">
+        <div class="ad-slot ad-sidebar" data-ad-slot="sidebar-skyscraper" aria-hidden="true"></div>
+        <div class="card">
+          <h3 style="margin-top:0;font-size:1rem">Popular Solar Sizing Guides</h3>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <a class="link-chip" href="/arrays/2000w-48v-series-solar-array-calculator/">2,000W 48V Series Array</a><a class="link-chip" href="/arrays/4000w-48v-series-solar-array-calculator/">4,000W 48V Series Array</a><a class="link-chip" href="/mppt/victron-smartsolar-150-60-4-400w-panels-4s-cold-voc-check/">Victron 150/60 + 4× 400W</a><a class="link-chip" href="/mppt/ecoflow-delta-2-60v-pv-input-3-200w-panels-3s-cold-voc-check/">EcoFlow DELTA 2 + 3× 200W</a><a class="link-chip" href="/batteries/10-24kwh-48v-lifepo4-battery-5kwh-daily-load/">10.24 kWh Bank @ 5 kWh/Day</a><a class="link-chip" href="/kits/full-time-off-grid-homestead-cabin-1-200-sq-ft-solar-sizing/">Off-Grid Homestead Cabin Kit</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about/">NEC 690 Methodology</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Use</a>
+        <a href="/contact/">Contact</a>
+        <a href="/sitemap.xml">XML Sitemap</a>
+      </div>
+      <p>&copy; 2026 SolarArrayMatrix. Solar PV open-circuit voltage temperature correction follows NEC Article 690.7 (-0.33%/°C conservative crystalline silicon factor) and NEC 690.8 (1.56× continuous Isc ampacity). Always verify module datasheet temperature coefficients and local AHJ electrical codes.</p>
+    </div>
+  </footer>
+
+  <div class="binder-backdrop" id="binder-backdrop"></div>
+  <aside class="binder-drawer" id="project-binder-drawer" aria-label="Saved Solar Specs Binder">
+    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--brand);padding-bottom:10px;margin-bottom:12px">
+      <strong style="font-family:var(--font-mono)">📌 Saved Solar Systems</strong>
+      <button id="btn-close-binder" class="theme-btn" type="button">✕ Close</button>
+    </div>
+    <p style="font-size:0.82rem;color:var(--text-muted);margin-top:0">Saved locally in your browser so you can compare string Voc ceilings and MPPT sizes.</p>
+    <div id="binder-items-list"></div>
+  </aside>
+  <script src="/assets/app.377875d2.js" defer></script>
+</body>
+</html>

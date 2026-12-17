@@ -1,0 +1,15 @@
+{
+  "name": "SolarArrayMatrix — Off-Grid Solar & Cold Voc Calculator",
+  "short_name": "SolarArray",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090e0c",
+  "theme_color": "#047857",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

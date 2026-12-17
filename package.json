@@ -1,0 +1,9 @@
+{
+  "name": "solararray-matrix",
+  "version": "1.0.0",
+  "description": "Off-Grid Solar Panel Array, Cold-Weather Voc MPPT Safety & LiFePO4 Battery Bank Sizing Matrix (261 Static Pages)",
+  "scripts": {
+    "build": "node src/generate-data.js && node src/build.js"
+  },
+  "license": "MIT"
+}
